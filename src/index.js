@@ -23,7 +23,7 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ error: err.message || 'Server error' });
 });
 
-const PORT = process.env.PORT || 4000;
+const PORT = process.env.PORT || 7777;
 
 // Start listening immediately so front-end can be tested even when DB is not available.
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
